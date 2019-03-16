@@ -6,17 +6,3 @@ Here are the files you need (three protocol files and one modified file) [123sol
 
 cd to the folder you've got 123solar in and then unpack the archive to do the business.
 
-If you want to do it manually:
-
-pop these three files in 123solar/scripts/protocols/
-
-[jfyspot.php](http://bramley.auld.me.uk/123solar/jfyspot.php)
-
-[jfyspot_checks.php](http://bramley.auld.me.uk/123solar/jfyspot_checks.php)
-
-[jfyspot_startup.php](http://bramley.auld.me.uk/123solar/jfyspot_startup.php)
-
-then patch 123solar/admin/admin_invt.php with the file
-[admin_invt.php.diff](http://bramley.auld.me.uk/123solar/admin_invt.php.diff)
-
-or just add jfyspot to the end of $portlist (approx line 72)
